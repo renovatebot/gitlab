@@ -21,6 +21,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7.0.1
         with:
+          persist-credentials: false
           show-progress: false
 
       - name: Restore renovate repo cache
