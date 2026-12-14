@@ -53,7 +53,7 @@ jobs:
         uses: renovatebot/github-action@v48.0.3
         with:
           token: ${{ secrets.GITLAB_TOKEN }}
-          renovate-version: 45.32.4
+          renovate-version: 45.32.5
           configurationFile: config.js
           docker-volumes: |
             /tmp:/tmp ;
